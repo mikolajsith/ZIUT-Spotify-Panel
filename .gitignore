@@ -1,0 +1,23 @@
+# Local build and debug output
+/build/
+/out/
+*.exe
+*.dll
+*.pdb
+*.log
+check
+*.pyc
+__pycache__/
+.venv/
+.pio/
+.idea/
+.vscode/
+**/scene/
+**/EC11_R1/
+**/sizes.json
+# Personal configuration
+port.txt
+*.user
+.env
+.DS_Store
+Thumbs.db
